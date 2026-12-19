@@ -1,7 +1,7 @@
 ---
 title: "选课简谈"
-date: 2026-07-20 00:00:00 +0800
-categories: [Courses, Others]
+last_modified_at: 2026-09-07 13:22:00 +0800
+categories: [Learning, Remarks]
 tags: [Course Selection]
 
 description: 本文基于本人的上课体验总结了一些选课经验，仅供参考

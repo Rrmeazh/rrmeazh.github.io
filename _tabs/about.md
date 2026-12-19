@@ -25,7 +25,7 @@ I'm Rrmeazh, an undergraduate from School of Engineering Mechanics, Norea Univer
    * Set the website creation date in UTC format
    * This date should be when the site was first deployed
    */
-  const siteCreateDate = new Date("2026-07-06T06:00:00Z");
+  const siteCreateDate = new Date("2026-07-06T10:24:00+08:00");
   
   /*
    * Calculates and updates the website running time
@@ -70,4 +70,4 @@ I'm Rrmeazh, an undergraduate from School of Engineering Mechanics, Norea Univer
   setInterval(updateRuntime, 1000);
 </script>
 
-Total posts published: {{ site.posts | size }}.
+{{ site.posts | size }} posts have been published on this site so far.

@@ -1,7 +1,7 @@
 ---
 title: "选课简谈补丁——生产实习个人向测评"
-date: 2026-9-7 00:00:00 +0800
-categories: [Courses, Others]
+last_modified_at: false
+categories: [Learning, Remarks]
 tags: [Production Practice]
 author: [Anonymous]
 

@@ -1,7 +1,7 @@
 ---
 title: "信号与系统中各种变换的关系"
-date: 2026-8-20 00:00:00 +0800
-categories: [Courses, Signals and System]
+last_modified_at: false
+categories: [Learning, Notes]
 tags: [Signals and System]
 math: true
 

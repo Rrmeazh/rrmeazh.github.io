@@ -1,7 +1,7 @@
 ---
 title: "近场光学初探"
-date: 2026-07-31 00:00:00 +0800
-categories: [Courses, Physics]
+last_modified_at: false
+categories: [Learning, Notes]
 tags: [Optics]
 math: true
 

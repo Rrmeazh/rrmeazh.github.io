@@ -1,7 +1,7 @@
 ---
 title: "飞行器结构力学期中试卷"
-date: 2026-07-06 00:00:00 +0800
-categories: [Courses, Mechanics]
+last_modified_at: 2026-07-20 02:32:00 +0800
+categories: [Learning, Resources]
 tags: [Solid Mechanics, Aerospace]
 math: true
 

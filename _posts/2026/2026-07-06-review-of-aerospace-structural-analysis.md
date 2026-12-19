@@ -1,7 +1,7 @@
 ---
 title: "飞行器结构力学测评"
-date: 2026-07-06 00:00:00 +0800
-categories: [Courses, Mechanics]
+last_modified_at: 2026-07-31 17:01:00 +0800
+categories: [Learning, Remarks]
 tags: [Solid Mechanics, Aerospace]
 
 description: 本文介绍了某大学的一门“精品”课程，并记载了关于某书院的一些随想
